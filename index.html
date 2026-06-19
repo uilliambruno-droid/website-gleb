@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gleb Sysoenkov | Real Estate Agent Broker</title>
+    <meta
+      name="description"
+      content="Explore premium Dubai homes with Gleb Sysoenkov, your trusted real estate broker for leasing and sales in prime communities."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <a class="navbar-brand brand-mark" href="#top">
+            <span class="brand-mark__dot"></span>
+            Gleb Sysoenkov Realty
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#siteNav"
+            aria-controls="siteNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="siteNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+              <li class="nav-item"><a class="nav-link" href="#properties">Properties</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <li class="nav-item ms-lg-2">
+                <a class="btn btn-primary btn-cta" href="#contact">Book a call</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero-section section-pad">
+          <div class="hero-backdrop">
+            <span class="orb orb-a" data-parallax="-0.16"></span>
+            <span class="orb orb-b" data-parallax="0.12"></span>
+            <span class="grid-pattern"></span>
+          </div>
+
+          <div class="container position-relative">
+            <div class="row align-items-center gy-5">
+              <div class="col-lg-6">
+                <div class="eyebrow reveal">Real Estate Agent Broker</div>
+                <h1 class="display-hero reveal delay-1">
+                  Find your next Dubai home with <span data-agent-name></span>.
+                </h1>
+                <p class="lead hero-copy reveal delay-2" data-agent-tagline></p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4 reveal delay-3">
+                  <a href="#properties" class="btn btn-primary btn-lg btn-hero">View properties</a>
+                  <a href="#contact" class="btn btn-outline-dark btn-lg btn-hero-secondary">Contact Gleb</a>
+                </div>
+
+                <div class="hero-metrics reveal delay-4" id="heroMetrics"></div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="hero-visual reveal delay-2">
+                  <div class="portrait-frame" data-parallax="0.18">
+                    <img
+                      src="assets/profile.jpg"
+                      alt="Portrait of Gleb Sysoenkov, Dubai real estate broker"
+                      class="portrait-image"
+                    />
+                    <div class="portrait-caption">
+                      <strong>Gleb Sysoenkov</strong>
+                      <span>Trusted broker for Dubai Marina, JBR and nearby prime communities</span>
+                    </div>
+                  </div>
+
+                  <div class="floating-card floating-card--top" data-parallax="-0.28">
+                    <span class="floating-card__label">Portfolio</span>
+                    <strong data-agent-count></strong>
+                    <small>active opportunities across rental and sale markets</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-pad section-divide" id="profile">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="section-kicker">Profile summary</span>
+              <h2>A broker focused on results, transparency and speed.</h2>
+              <p>
+                Gleb combines local market insight with a practical, client-first process to help buyers, investors and
+                tenants make confident decisions in Dubai's most competitive communities.
+              </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+              <div class="col-lg-5">
+                <div class="profile-panel glass-card reveal delay-1">
+                  <div class="profile-panel__header">
+                    <div>
+                      <div class="small-label">Agent</div>
+                      <h3 data-agent-name></h3>
+                    </div>
+                    <span class="status-pill">Broker</span>
+                  </div>
+                  <p class="profile-text" data-agent-about></p>
+
+                  <div class="info-list" id="agentFacts"></div>
+                </div>
+              </div>
+
+              <div class="col-lg-7">
+                <div class="glass-card reveal delay-2 h-100">
+                  <div class="section-heading section-heading--compact">
+                    <span class="section-kicker">Why clients choose Gleb</span>
+                    <h3>Expert guidance from first call to signed contract.</h3>
+                  </div>
+
+                  <div class="feature-grid" id="featureGrid"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-pad" id="properties">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="section-kicker">Featured properties</span>
+              <h2>Prime Dubai properties selected for your goals.</h2>
+              <p>
+                From waterfront apartments to high-demand investment units, each listing is curated to match lifestyle,
+                rental yield targets and long-term value potential.
+              </p>
+            </div>
+
+            <div class="row g-4" id="propertyGrid"></div>
+          </div>
+        </section>
+
+        <section class="section-pad section-divide" id="contact">
+          <div class="container">
+            <div class="row g-4 align-items-stretch">
+              <div class="col-lg-5">
+                <div class="glass-card contact-panel reveal h-100">
+                  <span class="section-kicker">Contact</span>
+                  <h2>Speak directly with Gleb today.</h2>
+                  <p>
+                    Get quick answers on availability, viewings, pricing and negotiation strategy through WhatsApp,
+                    phone or email.
+                  </p>
+
+                  <div class="contact-actions" id="contactList"></div>
+                </div>
+              </div>
+
+              <div class="col-lg-7">
+                <div class="glass-card reveal delay-1 contact-form-panel h-100">
+                  <div class="section-heading section-heading--compact">
+                    <span class="section-kicker">Quick enquiry</span>
+                    <h3>Share what you are looking for.</h3>
+                  </div>
+
+                  <form class="enquiry-form" id="enquiryForm">
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label class="form-label" for="name">Your name</label>
+                        <input type="text" class="form-control form-control-lg" id="name" placeholder="Your name" />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label" for="email">Email</label>
+                        <input type="email" class="form-control form-control-lg" id="email" placeholder="you@example.com" />
+                      </div>
+                      <div class="col-12">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea
+                          class="form-control form-control-lg"
+                          id="message"
+                          rows="5"
+                          placeholder="Tell Gleb what kind of property you are looking for..."
+                        ></textarea>
+                      </div>
+                      <div class="col-12 d-flex flex-wrap gap-3 align-items-center">
+                        <button type="submit" class="btn btn-primary btn-lg btn-hero">Prepare enquiry</button>
+                        <span class="form-note">You can also contact Gleb directly on WhatsApp for a faster response.</span>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div class="footer-col">
+            <strong data-agent-name></strong>
+            <div class="footer-muted">Real Estate Agent Broker in Dubai, UAE</div>
+          </div>
+          <div class="footer-col">
+            <strong>Website navigation</strong>
+            <div class="footer-links">
+              <a href="#profile">Profile</a>
+              <a href="#properties">Properties</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <strong>Gleb contact</strong>
+            <div class="footer-links">
+              <a href="https://wa.me/971585621477?text=Hello%20Gleb%2C%20I%20am%20interested%20in%20a%20property%20in%20Dubai." target="_blank" rel="noopener noreferrer">WhatsApp: +971 58 562 1477</a>
+              <a href="tel:+971585621477">Phone: +971 58 562 1477</a>
+              <a href="mailto:gsysoenkov@gmail.com">Email: gsysoenkov@gmail.com</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <strong>Developed by Uilliam Santos</strong>
+            <div class="footer-muted">Fullstack Developer</div>
+            <div class="footer-links">
+              <a href="https://uilliambruno-droid.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+              <a href="mailto:uilliambruno@gmail.com">uilliambruno@gmail.com</a>
+              <a href="https://wa.me/971585645920?text=Hello%20Uilliam" target="_blank" rel="noopener noreferrer">WhatsApp: +971 58 564 5920</a>
+              <a href="https://github.com/uilliambruno-droid" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/uilliambruno/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
